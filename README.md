@@ -170,8 +170,15 @@ const sufiyan = {
 
 <div align="center">
 
-<!-- Snake Animation (enable via GitHub Actions) -->
-<img src="https://raw.githubusercontent.com/SufiyanShahidDev/SufiyanShahidDev/output/snake.svg" alt="Snake animation" />
+
+<picture>
+    <source media="(prefers-color-scheme: dark)"
+        srcset="https://raw.githubusercontent.com/Sufiyan244/Sufiyan244/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+        srcset="https://raw.githubusercontent.com/Sufiyan244/Sufiyan244/output/github-snake.svg" />
+    <img alt="github contribution grid snake animation"
+        src="https://raw.githubusercontent.com/Sufiyan244/Sufiyan244/output/github-snake.svg" />
+</picture>
 
 <!-- Footer Wave -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&text=Thanks%20for%20visiting!%20⭐%20Star%20my%20repos%20if%20you%20find%20them%20useful!&fontSize=14&fontColor=ffffff&fontAlignY=65" />
